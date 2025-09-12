@@ -1,12 +1,37 @@
-﻿<li>
-    <a href="/Student/ByViewData">ByViewData</a>
-    </li>
-<li>
-    <a href="/Student/ByViewBag">ByViewBag</a>
-    </li>
-<li>
-    <a href="/Student/ByTempData">ByTempData</a>
-    </li>
-<li>
-    <a href="/Student/ByModel">ByModel</a>
-    </li>
+﻿<a href="/Student/ByViewData">ByViewData</a>
+|
+<a href="/Student/ByViewBag">ByViewBag</a>
+|
+ <a href="/Student/ByTempData">ByTempData</a>
+|
+<a href="/Student/ByModel">ByModel</a>
+  
+@model IEnumerable<Student>
+@{
+    ViewData["Title"] = "Students";
+}
+<h2>Students</h2>
+<form method="get" class="mb-3">
+        <input name="q" class="form-control" placeholder="Search Name ..." value="@Context.Request.Query["q"]" />       
+</form>
+<p><a class="btn btn-primary" asp-action="Create">Add New</a></p>
+
+<table class="table table-striped">
+    <thead>
+        <tr><th>Id</th><th>Name</th><th>LastName</th><th>Mobile</th><th>BirthDate</th></tr>
+    </thead>
+    <tbody>
+      @foreach (var s in Model)
+        {
+            <tr>
+                <td>@s.Id</td>
+                <td>@s.Name</td>
+                <td>@s.LastName</td>
+                <td>@s.Mobile</td>
+                 <td>@s.BirthDate</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Youtube\\TalieTechProject\\TalieTech\\TalieTech\\TalieTech.csproj": {}
+    "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\TalieTech.csproj": {}
   },
   "projects": {
-    "D:\\Youtube\\TalieTechProject\\TalieTech\\TalieTech\\TalieTech.csproj": {
+    "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\TalieTech.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Youtube\\TalieTechProject\\TalieTech\\TalieTech\\TalieTech.csproj",
+        "projectUniqueName": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\TalieTech.csproj",
         "projectName": "TalieTech",
-        "projectPath": "D:\\Youtube\\TalieTechProject\\TalieTech\\TalieTech\\TalieTech.csproj",
+        "projectPath": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\TalieTech.csproj",
         "packagesPath": "C:\\Users\\Talieh\\.nuget\\packages\\",
-        "outputPath": "D:\\Youtube\\TalieTechProject\\TalieTech\\TalieTech\\obj\\",
+        "outputPath": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -49,6 +49,18 @@
       "frameworks": {
         "net9.0": {
           "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.8, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
