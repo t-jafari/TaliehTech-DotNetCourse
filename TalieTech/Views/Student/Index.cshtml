@@ -29,6 +29,11 @@
                 <td>@s.LastName</td>
                 <td>@s.Mobile</td>
                  <td>@s.BirthDate</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@s.Id">Edit</a> |
+                    <a asp-action="Details" asp-route-id="@s.Id">Details</a> |
+                    <a asp-action="Delete" asp-route-id="@s.Id">Delete</a>
+                </td>
             </tr>
         }
     </tbody>

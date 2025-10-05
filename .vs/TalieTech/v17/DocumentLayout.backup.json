@@ -3,24 +3,48 @@
   "WorkspaceRootPath": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{58EBB191-4091-44E3-AC4D-521C73B86AC9}|TalieTech\\TalieTech.csproj|d:\\youtube\\talietechproject\\taliehtech-dotnetcourse\\talietech\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{58EBB191-4091-44E3-AC4D-521C73B86AC9}|TalieTech\\TalieTech.csproj|solutionrelative:talietech\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{58EBB191-4091-44E3-AC4D-521C73B86AC9}|TalieTech\\TalieTech.csproj|d:\\youtube\\talietechproject\\taliehtech-dotnetcourse\\talietech\\views\\courses\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58EBB191-4091-44E3-AC4D-521C73B86AC9}|TalieTech\\TalieTech.csproj|solutionrelative:talietech\\views\\courses\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58EBB191-4091-44E3-AC4D-521C73B86AC9}|TalieTech\\TalieTech.csproj|d:\\youtube\\talietechproject\\taliehtech-dotnetcourse\\talietech\\views\\courses\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58EBB191-4091-44E3-AC4D-521C73B86AC9}|TalieTech\\TalieTech.csproj|solutionrelative:talietech\\views\\courses\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58EBB191-4091-44E3-AC4D-521C73B86AC9}|TalieTech\\TalieTech.csproj|d:\\youtube\\talietechproject\\taliehtech-dotnetcourse\\talietech\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58EBB191-4091-44E3-AC4D-521C73B86AC9}|TalieTech\\TalieTech.csproj|solutionrelative:talietech\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58EBB191-4091-44E3-AC4D-521C73B86AC9}|TalieTech\\TalieTech.csproj|d:\\youtube\\talietechproject\\taliehtech-dotnetcourse\\talietech\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58EBB191-4091-44E3-AC4D-521C73B86AC9}|TalieTech\\TalieTech.csproj|solutionrelative:talietech\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{58EBB191-4091-44E3-AC4D-521C73B86AC9}|TalieTech\\TalieTech.csproj|d:\\youtube\\talietechproject\\taliehtech-dotnetcourse\\talietech\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{58EBB191-4091-44E3-AC4D-521C73B86AC9}|TalieTech\\TalieTech.csproj|solutionrelative:talietech\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{58EBB191-4091-44E3-AC4D-521C73B86AC9}|TalieTech\\TalieTech.csproj|d:\\youtube\\talietechproject\\taliehtech-dotnetcourse\\talietech\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{58EBB191-4091-44E3-AC4D-521C73B86AC9}|TalieTech\\TalieTech.csproj|solutionrelative:talietech\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{58EBB191-4091-44E3-AC4D-521C73B86AC9}|TalieTech\\TalieTech.csproj|d:\\youtube\\talietechproject\\taliehtech-dotnetcourse\\talietech\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{58EBB191-4091-44E3-AC4D-521C73B86AC9}|TalieTech\\TalieTech.csproj|solutionrelative:talietech\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{58EBB191-4091-44E3-AC4D-521C73B86AC9}|TalieTech\\TalieTech.csproj|d:\\youtube\\talietechproject\\taliehtech-dotnetcourse\\talietech\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{58EBB191-4091-44E3-AC4D-521C73B86AC9}|TalieTech\\TalieTech.csproj|solutionrelative:talietech\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58EBB191-4091-44E3-AC4D-521C73B86AC9}|TalieTech\\TalieTech.csproj|d:\\youtube\\talietechproject\\taliehtech-dotnetcourse\\talietech\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58EBB191-4091-44E3-AC4D-521C73B86AC9}|TalieTech\\TalieTech.csproj|solutionrelative:talietech\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58EBB191-4091-44E3-AC4D-521C73B86AC9}|TalieTech\\TalieTech.csproj|d:\\youtube\\talietechproject\\taliehtech-dotnetcourse\\talietech\\models\\studentcourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58EBB191-4091-44E3-AC4D-521C73B86AC9}|TalieTech\\TalieTech.csproj|solutionrelative:talietech\\models\\studentcourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58EBB191-4091-44E3-AC4D-521C73B86AC9}|TalieTech\\TalieTech.csproj|d:\\youtube\\talietechproject\\taliehtech-dotnetcourse\\talietech\\models\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58EBB191-4091-44E3-AC4D-521C73B86AC9}|TalieTech\\TalieTech.csproj|solutionrelative:talietech\\models\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58EBB191-4091-44E3-AC4D-521C73B86AC9}|TalieTech\\TalieTech.csproj|d:\\youtube\\talietechproject\\taliehtech-dotnetcourse\\talietech\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58EBB191-4091-44E3-AC4D-521C73B86AC9}|TalieTech\\TalieTech.csproj|solutionrelative:talietech\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58EBB191-4091-44E3-AC4D-521C73B86AC9}|TalieTech\\TalieTech.csproj|d:\\youtube\\talietechproject\\taliehtech-dotnetcourse\\talietech\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58EBB191-4091-44E3-AC4D-521C73B86AC9}|TalieTech\\TalieTech.csproj|solutionrelative:talietech\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,68 +54,150 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\appsettings.json",
-              "RelativeDocumentMoniker": "TalieTech\\appsettings.json",
-              "ToolTip": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\appsettings.json",
-              "RelativeToolTip": "TalieTech\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-09-11T12:28:57.983Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Student.cs",
-              "DocumentMoniker": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\Models\\Student.cs",
-              "RelativeDocumentMoniker": "TalieTech\\Models\\Student.cs",
-              "ToolTip": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\Models\\Student.cs",
-              "RelativeToolTip": "TalieTech\\Models\\Student.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T03:42:26.349Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\Views\\Student\\Create.cshtml",
-              "RelativeDocumentMoniker": "TalieTech\\Views\\Student\\Create.cshtml",
-              "ToolTip": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\Views\\Student\\Create.cshtml",
-              "RelativeToolTip": "TalieTech\\Views\\Student\\Create.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABDAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-10T03:39:56.921Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "StudentController.cs",
               "DocumentMoniker": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\Controllers\\StudentController.cs",
               "RelativeDocumentMoniker": "TalieTech\\Controllers\\StudentController.cs",
               "ToolTip": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\Controllers\\StudentController.cs",
               "RelativeToolTip": "TalieTech\\Controllers\\StudentController.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAYwBQAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAADoAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T03:39:27.626Z"
+              "WhenOpened": "2025-10-04T08:12:55.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CoursesController.cs",
+              "DocumentMoniker": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\Controllers\\CoursesController.cs",
+              "RelativeDocumentMoniker": "TalieTech\\Controllers\\CoursesController.cs",
+              "ToolTip": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\Controllers\\CoursesController.cs",
+              "RelativeToolTip": "TalieTech\\Controllers\\CoursesController.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAswHgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T09:22:30.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "TalieTech\\Models\\Student.cs",
+              "ToolTip": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\Models\\Student.cs",
+              "RelativeToolTip": "TalieTech\\Models\\Student.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA7wCMAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T06:29:57.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Subject.cs",
+              "DocumentMoniker": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\Models\\Subject.cs",
+              "RelativeDocumentMoniker": "TalieTech\\Models\\Subject.cs",
+              "ToolTip": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\Models\\Subject.cs",
+              "RelativeToolTip": "TalieTech\\Models\\Subject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T06:09:20.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Course.cs",
+              "DocumentMoniker": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "TalieTech\\Models\\Course.cs",
+              "ToolTip": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\Models\\Course.cs",
+              "RelativeToolTip": "TalieTech\\Models\\Course.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T06:16:40.941Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\Views\\Student\\Index.cshtml",
-              "RelativeDocumentMoniker": "TalieTech\\Views\\Student\\Index.cshtml",
-              "ToolTip": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\Views\\Student\\Index.cshtml",
-              "RelativeToolTip": "TalieTech\\Views\\Student\\Index.cshtml",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "TalieTech\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "TalieTech\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:26:47.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\Views\\Courses\\Create.cshtml",
+              "RelativeDocumentMoniker": "TalieTech\\Views\\Courses\\Create.cshtml",
+              "ToolTip": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\Views\\Courses\\Create.cshtml",
+              "RelativeToolTip": "TalieTech\\Views\\Courses\\Create.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAEwAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-10T03:31:50.114Z"
+              "WhenOpened": "2025-09-30T10:10:03.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\Views\\Courses\\Edit.cshtml",
+              "RelativeDocumentMoniker": "TalieTech\\Views\\Courses\\Edit.cshtml",
+              "ToolTip": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\Views\\Courses\\Edit.cshtml",
+              "RelativeToolTip": "TalieTech\\Views\\Courses\\Edit.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAE0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T10:10:22.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "TalieTech\\Models\\Category.cs",
+              "ToolTip": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\Models\\Category.cs",
+              "RelativeToolTip": "TalieTech\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T06:05:11.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "TalieTech\\Controllers\\CategoriesController.cs",
+              "ToolTip": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "TalieTech\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAADwv3cAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T08:25:08.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StudentCourse.cs",
+              "DocumentMoniker": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\Models\\StudentCourse.cs",
+              "RelativeDocumentMoniker": "TalieTech\\Models\\StudentCourse.cs",
+              "ToolTip": "D:\\Youtube\\TalieTechProject\\TaliehTech-DotNetCourse\\TalieTech\\Models\\StudentCourse.cs",
+              "RelativeToolTip": "TalieTech\\Models\\StudentCourse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T06:23:07.051Z",
+              "EditorCaption": ""
             }
           ]
         }

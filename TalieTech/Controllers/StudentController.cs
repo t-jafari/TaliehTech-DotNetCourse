@@ -67,8 +67,66 @@ namespace TalieTech.Controllers
             await _db.SaveChangesAsync();
             return RedirectToAction(nameof(Index));
         }
+        public async Task<IActionResult> Edit(int? id)
+        {
+            if (id == null) return NotFound();
+
+            var student = await _db.Students
+                                        .Include(s => s.StudentCourses)
+                                        .ThenInclude(sc => sc.Course)
+                                        .FirstOrDefaultAsync(s => s.Id == id);
+            if (student == null) return NotFound();
+
+            ViewData["Categories"] = await _db.Categories.ToListAsync();
+            return View(student);
+        }
+        [HttpGet]
+        public async Task<JsonResult> GetSubjects(int categoryId)
+        {
+            var subjects = await _db.Subjects
+                                         .Where(s => s.CategoryId == categoryId)
+                                         .Select(s => new { s.Id, s.Name })
+                                         .ToListAsync();
+            return Json(subjects);
+        }
+
+        [HttpGet]
+        public async Task<JsonResult> GetCourses(int subjectId)
+        {
+            var courses = await _db.Courses
+                                        .Where(c => c.SubjectId == subjectId)
+                                        .Select(c => new { c.Id, c.Title })
+                                        .ToListAsync();
+            return Json(courses);
+        }
+        [HttpPost]
+        public async Task<IActionResult> AddCourses(int studentId, int[] SelectedCourseIds)
+        {
+            var existing = _db.StudentCourses.Where(sc => sc.StudentId == studentId);
+            var newCourses = SelectedCourseIds.Except(existing.Select(e => e.CourseId));
+
+            foreach (var cid in newCourses)
+                _db.StudentCourses.Add(new StudentCourse { StudentId = studentId, CourseId = cid });
+
+            await _db.SaveChangesAsync();
+            return RedirectToAction(nameof(Edit), new { id = studentId });
+        }
+
+        [HttpPost]
+        public async Task<IActionResult> RemoveCourse(int studentId, int courseId)
+        {
+            var sc = await _db.StudentCourses
+                                   .FirstOrDefaultAsync(x => x.StudentId == studentId && x.CourseId == courseId);
+            if (sc != null)
+            {
+                _db.StudentCourses.Remove(sc);
+                await _db.SaveChangesAsync();
+            }
+            return RedirectToAction(nameof(Edit), new { id = studentId });
+        }
 
     }
+
     public class StudentViewModel
     {
         public string Name { get; set; }

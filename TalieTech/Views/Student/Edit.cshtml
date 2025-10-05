@@ -1,0 +1,118 @@
+﻿<div class="form-group">
+    <label>Category</label>
+    <select id="CategoryId" class="form-control">
+        <option value="">-- انتخاب دسته‌بندی --</option>  @* پیش‌فرض خالی *@
+        @foreach (var c in (List<Category>)ViewData["Categories"])
+        {
+            <option value="@c.Id">@c.Name</option>
+        }
+    </select>
+</div>
+
+<div class="form-group">
+    <label>SubCategory(Subject)</label>
+    <select id="SubjectId" class="form-control"></select>
+</div>
+<form asp-action="AddCourses" method="post" id="addCourseForm">
+    <input type="hidden" name="studentId" value="@Model.Id" />
+    <div id="CoursesContainer">
+        <!-- اینجا با Ajax پر می‌شود: چک‌باکس‌های Course -->
+
+    </div>
+<div class="form-group">
+  <br />
+    <button id="btnAddCourse" type="submit" class="btn btn-primary" style="display:none">
+        افزودن دوره
+    </button>
+       
+        
+</div>
+</form>
+<br />
+<button id="btnAddCourseWithoutRefresh" type="button" class="btn btn-primary" style="display:none">
+    افزودن دوره بدون رفرش صفحه
+</button>
+<br />
+<h4>Registered Courses</h4>
+<table class="table">
+    <thead><tr><th>Name</th><th></th></tr></thead>
+    <tbody>
+        @foreach (var sc in Model.StudentCourses)
+        {
+            <tr>
+                <td>@sc.Course.Title</td>
+                <td>
+                    <form asp-action="RemoveCourse" method="post">
+                        <input type="hidden" name="studentId" value="@Model.Id" />
+                        <input type="hidden" name="courseId" value="@sc.CourseId" />
+                        <button class="btn btn-danger btn-sm">Remove</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+@section Scripts {
+    <script>
+        $(function () {
+
+            // وقتی Category تغییر کرد، Subject را لود کن
+            $('#CategoryId').on('change', function () {
+                var categoryId = $(this).val();
+                $('#SubjectId').empty();
+                $('#CoursesContainer').empty();
+
+                $.getJSON('/Student/GetSubjects', { categoryId: categoryId }, function (data) {
+                    $('#SubjectId').append('<option value="">-- انتخاب موضوع --</option>');
+                    $.each(data, function (i, item) {
+                        $('#SubjectId').append('<option value="' + item.id + '">' + item.name + '</option>');
+                    });
+                });
+            });
+
+            // وقتی Subject تغییر کرد، Course را لود کن (چک‌باکس چند انتخابی)
+            $('#SubjectId').on('change', function () {
+                var subjectId = $(this).val();
+                $('#CoursesContainer').empty();
+                 $('#btnAddCourse').hide(); // مخفی قبل از پر کردن
+                 $('#btnAddCourseWithoutRefresh').hide(); // مخفی قبل از پر کردن
+
+                $.getJSON('/Student/GetCourses', { subjectId: subjectId }, function (data) {
+                    if (data.length > 0) {
+                    $.each(data, function (i, item) {
+                        $('#CoursesContainer').append(
+                            '<div class="form-check" style="padding-top:20px">' +
+                            '<input class="form-check-input" type="checkbox" name="SelectedCourseIds" value="' + item.id + '"/>' +
+                            '<label class="form-check-label">' + item.title + '</label>' +
+                            '</div>');
+                    });
+                    $('#btnAddCourse').show(); // فقط وقتی داده داریم نمایش بده
+                    $('#btnAddCourseWithoutRefresh').show(); // فقط وقتی داده داریم نمایش بده
+                 
+                    }
+                });
+            });
+
+                    $('#btnAddCourseWithoutRefresh').on('click', function () {
+            var studentId = @Model.Id;
+            var selectedIds = [];
+            $('input[name="SelectedCourseIds"]:checked').each(function () {
+                selectedIds.push($(this).val());
+            });
+
+            $.ajax({
+                type: 'POST',
+                url: '/Student/AddCourses',
+                 traditional: true,
+                data: { studentId: studentId, SelectedCourseIds: selectedIds },
+                traditional: true,
+                success: function () {
+                    location.reload(); // یا آپدیت جدول دوره‌های ثبت‌نامی
+                }
+            });
+        });
+
+
+        });
+    </script>
+}
