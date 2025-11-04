@@ -1,0 +1,64 @@
+﻿<nav class="navbar navbar-expand-lg navbar-light container">
+    <a class="navbar-brand d-flex align-items-center" asp-controller="Home" asp-action="Index">
+        <img src="~/images/logo.png" alt="TalieTech" style="height:40px;margin-inline-start:8px" />
+        <span class="fw-bold">تالیتک</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav align-items-center me-auto">
+            <!-- منوها سمت راست -->
+            <li class="nav-item"><a href="index.html" class="nav-link active">خانه</a></li>
+            <li class="nav-item"><a href="courses.html" class="nav-link">دوره‌ها</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">مدرسین</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">تماس با ما</a></li>
+        </ul>
+
+        <!-- آیتم‌های سمت چپ (سبد خرید، کاربر، ثبت‌نام/ورود) -->
+        <ul class="navbar-nav align-items-center ms-auto">
+            <li class="nav-item dropdown me-3">
+                <a class="nav-link dropdown-toggle position-relative" href="#" id="cartDropdown" role="button" data-bs-toggle="dropdown">
+                    <img src="~/images/shopping-cart.png" class="rounded-circle" style="height:32px;width:32px;object-fit:cover;" alt="User" />
+                    <i class="bi bi-cart3 fs-5"></i>
+                    <span class="badge bg-danger position-absolute top-0 start-100 translate-middle" id="cartCount">0</span>
+                </a>
+                <div class="dropdown-menu dropdown-menu-end p-3" aria-labelledby="cartDropdown" style="min-width: 280px;">
+                    <div id="cartItems">
+                        <em>سبد شما خالی است</em>
+
+                        @* @await Component.InvokeAsync("BasketMenu") *@
+
+                    </div>
+                    <div class="mt-2 d-grid">
+                        <a href="/bascket/checkout" class="btn btn-primary btn-sm">مشاهده سبد</a>
+                        @*   <a asp-controller="Cart" asp-action="Index" class="btn btn-primary btn-sm">مشاهده سبد</a> *@
+                    </div>
+                </div>
+            </li>
+
+            <li class="nav-item dropdown me-3">
+                <a class="nav-link dropdown-toggle d-flex align-items-center" href="#" id="userDropdown" role="button" data-bs-toggle="dropdown">
+                    <img src="~/images/user-avatar.png" class="rounded-circle" style="height:32px;width:32px;object-fit:cover;" alt="User" />
+                </a>
+                <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="userDropdown">
+                    <li><a class="dropdown-item" asp-controller="Account" asp-action="Profile">پروفایل</a></li>
+                    <li><a class="dropdown-item" asp-controller="Account" asp-action="ChangePassword">تغییر رمز</a></li>
+                    <li><a class="dropdown-item" asp-area="admin" asp-controller="categories" asp-action="index">ادمین</a></li>
+                    <li><hr class="dropdown-divider" /></li>
+                    <li><a class="dropdown-item" asp-controller="Account" asp-action="Logout">خروج</a></li>
+                </ul>
+            </li>
+
+
+
+            <li class="nav-item d-flex align-items-center">
+                <a href="#" class="btn  btn-sm me-2">ورود</a>
+                <a href="#" class="btn btn-warning btn-sm">ثبت‌نام</a>
+            </li>
+        </ul>
+    </div>
+
+</nav>

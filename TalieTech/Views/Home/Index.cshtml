@@ -3,7 +3,75 @@
 }
 
 <div class="text-center">
-    <h1 class="display-4">@Model</h1>
-    <br />
-    <p dir="rtl">آموزش <a href="https://www.youtube.com/@@TalieTech">ASP.NET Core</a> با طلیعه جعفری.</p>
+
+    <!-- بنر معرفی -->
+    <header class="hero-section text-center text-light d-flex align-items-center justify-content-center">
+        <div class="hero-overlay"></div>
+        <div class="container position-relative">
+            <h1 class="display-5 fw-bold mb-3">یادگیری را از همین امروز شروع کن!</h1>
+            <p class="lead mb-4">به جمع هزاران دانشجوی موفق ما بپیوند و مهارت&zwnj;های جدید یاد بگیر</p>
+
+            <div class="search-box mx-auto">
+                <form class="d-flex flex-wrap justify-content-center gap-2" method="get" action="/Course">
+                    @await Component.InvokeAsync("CategorySubject")
+                  
+
+                    <input name="q" class="form-control w-auto" type="search" placeholder="جستجو در دوره‌ها..." aria-label="Search">
+                    <button class="btn btn-primary px-4" type="submit">جستجو</button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <!-- بخش دوره‌ها -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">دوره‌های محبوب</h2>
+                <p class="text-muted">برترین دوره‌ها با تدریس اساتید مجرب</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card course-card shadow-sm">
+                        <img src="/images/course1.png" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">آموزش برنامه‌نویسی ASP.NET Core</h5>
+                            <p class="card-text text-muted">از صفر تا ساخت پروژه واقعی</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="fw-bold text-primary">450,000 تومان</span>
+                                <a href="/courses/details/1" class="btn btn-outline-primary btn-sm">جزئیات</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card course-card shadow-sm">
+                        <img src="/images/course2.png" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">آموزش طراحی وب با Bootstrap 5</h5>
+                            <p class="card-text text-muted">طراحی واکنش‌گرا و مدرن</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="fw-bold text-primary">320,000 تومان</span>
+                                <a href="course-details.html" class="btn btn-outline-primary btn-sm">جزئیات</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card course-card shadow-sm">
+                        <img src="/images/course3.png" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">مهارت‌های تدریس برای مدرسین</h5>
+                            <p class="card-text text-muted">چطور تدریس جذاب و مؤثر داشته باشیم</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="fw-bold text-primary">290,000 تومان</span>
+                                <a href="course-details.html" class="btn btn-outline-primary btn-sm">جزئیات</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
 </div>

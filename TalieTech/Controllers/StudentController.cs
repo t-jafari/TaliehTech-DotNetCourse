@@ -109,14 +109,14 @@ namespace TalieTech.Controllers
                 _db.StudentCourses.Add(new StudentCourse { StudentId = studentId, CourseId = cid });
 
             await _db.SaveChangesAsync();
+            TempData["Success"] = "دوره‌ها با موفقیت اضافه شدند.";
             return RedirectToAction(nameof(Edit), new { id = studentId });
         }
 
         [HttpPost]
         public async Task<IActionResult> RemoveCourse(int studentId, int courseId)
         {
-            var sc = await _db.StudentCourses
-                                   .FirstOrDefaultAsync(x => x.StudentId == studentId && x.CourseId == courseId);
+            var sc = await _db.StudentCourses.FirstOrDefaultAsync(x => x.StudentId == studentId && x.CourseId == courseId);
             if (sc != null)
             {
                 _db.StudentCourses.Remove(sc);

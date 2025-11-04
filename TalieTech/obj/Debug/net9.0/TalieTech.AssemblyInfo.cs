@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TalieTech")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+86c212359c8cb36e9fe2367d24e8661ac8292683")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+32173946a1b2c0022bf1165139e52ad4e2223e84")]
 [assembly: System.Reflection.AssemblyProductAttribute("TalieTech")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TalieTech")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

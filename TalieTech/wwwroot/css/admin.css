@@ -1,0 +1,132 @@
+﻿/* ----------------------------------------------
+   استایل اختصاصی تم تیره پنل مدیریت TalieTech
+   ---------------------------------------------- */
+
+:root {
+    --admin-bg: #F4F5FA;
+    --admin-sidebar: #1e1e1e;
+    --admin-card: #242424;
+    --admin-text: #e5e5e5;
+    --admin-accent: #6f42c1;
+}
+
+body {
+    font-family: 'Vazir', sans-serif;
+    background-color: var(--admin-bg);
+    color: var(--admin-text);
+    direction: rtl;
+}
+.p-4 {
+    color: #121212;
+}
+/* ساختار اصلی */
+.admin-wrapper {
+    min-height: 100vh;
+}
+
+/* منوی سمت راست */
+.admin-sidebar {
+    width: 250px;
+    background-color: var(--admin-sidebar);
+    color: var(--admin-text);
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+    z-index: 100;
+}
+
+    .admin-sidebar .brand {
+        border-bottom: 1px solid #333;
+        color: var(--admin-accent);
+        font-weight: 700;
+    }
+
+    .admin-sidebar ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .admin-sidebar .nav-link {
+        color: var(--admin-text);
+        padding: 12px 20px;
+        display: flex;
+        align-items: center;
+        transition: all 0.2s;
+    }
+
+        .admin-sidebar .nav-link i {
+            margin-left: 8px;
+        }
+
+        .admin-sidebar .nav-link:hover,
+        .admin-sidebar .nav-link.active {
+            background-color: var(--admin-accent);
+            color: #fff;
+        }
+
+    .admin-sidebar .logout {
+        border-top: 1px solid #333;
+        margin-top: 10px;
+    }
+
+/* محتوای اصلی */
+.admin-content {
+    margin-right: 250px;
+    background-color: var(--admin-bg);
+    color: var(--admin-text);
+    min-height: 100vh;
+}
+
+/* هدر */
+.admin-header {
+    background-color: var(--admin-card);
+    border-bottom: 1px solid #333;
+    padding: 10px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+    .admin-header .bi {
+        cursor: pointer;
+        font-size: 1.2rem;
+    }
+
+.card-admin {
+    background-color: var(--admin-card);
+    border: none;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+}
+
+/* دکمه‌ها */
+.btn-admin {
+    background: linear-gradient(90deg, var(--admin-accent), #0078d4);
+    border: none;
+    color: #fff;
+    border-radius: 8px;
+    padding: 8px 16px;
+}
+
+    .btn-admin:hover {
+        opacity: 0.9;
+    }
+
+/* جدول‌ها */
+.table-dark-custom {
+    color: #ccc;
+    background-color: var(--admin-card);
+}
+
+    .table-dark-custom thead {
+        background-color: #2b2b2b;
+    }
+
+    .table-dark-custom td,
+    .table-dark-custom th {
+        border-color: #3a3a3a;
+    }

@@ -1,4 +1,14 @@
-﻿// Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
-// for details on configuring this project to bundle and minify static web assets.
+﻿$(function () {
+    // Load cart count & items on page load
+    loadCart();
 
-// Write your JavaScript code.
+    function loadCart() {
+        $.getJSON('/Cart/GetCartInfo', function (resp) {
+            // resp example: { count: 2, itemsHtml: "<div>...</div>" }
+            $('#cartCount').text(resp.count);
+            $('#cartItems').html(resp.itemsHtml || '<em>Your cart is empty</em>');
+        });
+    }
+
+    // After an item is added to cart, call loadCart() to refresh badge & dropdown.
+});

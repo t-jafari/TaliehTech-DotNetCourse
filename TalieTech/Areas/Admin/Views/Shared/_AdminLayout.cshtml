@@ -1,0 +1,61 @@
+﻿@* ----------------------------------------------
+   Layout اصلی بخش مدیریت (تم تیره)
+   برند: TalieTech Admin
+   زبان: فارسی - راست‌چین
+   ---------------------------------------------- *@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - بخش ادمین</title>
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/admin.css" />
+</head>
+<body>
+    <div class="admin-wrapper d-flex">
+
+        <!-- منوی سمت راست -->
+        <nav class="admin-sidebar">
+            <div class="brand text-center py-3">
+                <img src="~/images/Logo-light.png" alt="TalieTech" style="height:50px;margin-inline-start:8px" />
+
+@*                 <h4>بخش ادمین</h4>
+ *@            </div>
+            <ul class="nav flex-column">
+                <li><a href="/" class="nav-link"><i class="bi bi-speedometer2"></i>سایت عمومی</a></li>
+                <li><a href="/Admin/Courses" class="nav-link"><i class="bi bi-journal-text"></i> مدیریت دوره‌ها</a></li>
+                <li><a href="/admin/categories" class="nav-link"><i class="bi bi-people"></i> دسته بندی دوره ها</a></li>
+                <li><a href="/Admin/Orders" class="nav-link"><i class="bi bi-cart3"></i> سفارش‌ها</a></li>
+                <li><a href="/Admin/Users" class="nav-link"><i class="bi bi-gear"></i> کاربران</a></li>
+                <li><a href="/Account/Logout" class="nav-link logout"><i class="bi bi-box-arrow-left"></i> خروج</a></li>
+            </ul>
+        </nav>
+
+        <!-- محتوای اصلی -->
+        <div class="admin-content flex-fill">
+            <header class="admin-header d-flex justify-content-between align-items-center px-4">
+                <h5 class="m-0">@ViewData["Title"]</h5>
+                <div class="header-actions">
+                    <i class="bi bi-bell me-3"></i>
+                    <i class="bi bi-person-circle"></i>
+                </div>
+            </header>
+
+            <main class="p-4">
+                @RenderBody()
+            </main>
+        </div>
+    </div>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+@*     <script src="~/js/site.js" asp-append-version="true"></script>*@ 
+ <script>
+        const getSubjectsUrl = '@Url.Action("GetSubjectsByCategory", "Courses")';
+    </script>
+    <script src="~/js/Category-Subject.js" asp-append-version="true"></script>
+@await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

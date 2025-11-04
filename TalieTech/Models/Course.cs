@@ -13,6 +13,7 @@ namespace TalieTech.Models
         public string Description { get; set; } = string.Empty;
         public int SubjectId { get; set; }
         // One-to-many relationship with Subject
+        [Display(Name ="موضوع")]
         public Subject? Subject { get; set; } = null!;
         // Many-to-many relationship with Student
         public ICollection<StudentCourse> StudentCourses { get; set; } = new List<StudentCourse>();
