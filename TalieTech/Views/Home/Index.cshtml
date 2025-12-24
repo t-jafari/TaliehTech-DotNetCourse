@@ -1,4 +1,6 @@
-﻿@{
+﻿@model CourseIndexViewModel
+
+@{
     ViewData["Title"] = "Home Page";
 }
 
@@ -12,13 +14,18 @@
             <p class="lead mb-4">به جمع هزاران دانشجوی موفق ما بپیوند و مهارت&zwnj;های جدید یاد بگیر</p>
 
             <div class="search-box mx-auto">
-                <form class="d-flex flex-wrap justify-content-center gap-2" method="get" action="/Course">
-                    @await Component.InvokeAsync("CategorySubject")
-                  
+                <form class="d-flex flex-wrap justify-content-center gap-2" asp-controller="Courses" asp-action="Index">
+                    @await Component.InvokeAsync("CategorySubject",
+                    new { selectedCategoryId = Model.SelectedCategoryId, selectedSubjectId = Model.SelectedSubjectId })
 
-                    <input name="q" class="form-control w-auto" type="search" placeholder="جستجو در دوره‌ها..." aria-label="Search">
+                    <input type="hidden" name="categoryId" value="@Model.SelectedCategoryId" />
+                    <input type="hidden" name="subjectId" value="@Model.SelectedSubjectId" />
+                   
+                    <input name="q" class="form-control w-auto" type="search" placeholder="جستجو در دوره‌ها..."
+                           value="@Model.SearchText" />
                     <button class="btn btn-primary px-4" type="submit">جستجو</button>
                 </form>
+
             </div>
         </div>
     </header>
@@ -31,9 +38,76 @@
                 <p class="text-muted">برترین دوره‌ها با تدریس اساتید مجرب</p>
             </div>
             <div class="row g-4">
+                @foreach (var course in Model.Courses)
+                {
+                    <div class="col-md-4">
+                        <div class="card course-card shadow-sm">
+                            <img src="@course.ImagePath" class="card-img-top" alt="">
+                            <div class="card-body">
+                                <h5 class="card-title">@course.Title</h5>
+                                <p class="card-text text-muted">@course.Description</p>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    @* <span class="fw-bold text-primary">@course..ToString("N0") تومان</span> *@
+                                    <a href="/courses/details/@course.Id" class="btn btn-outline-primary btn-sm">جزئیات</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                }
+                @if (Model.TotalPages > 1)
+{
+    <nav aria-label="Page navigation" class="mt-4">
+        <ul class="pagination justify-content-center">
+
+            <!-- Previous -->
+            <li class="page-item @(Model.Page == 1 ? "disabled" : "")">
+                <a class="page-link"
+                   href="@Url.Action("Index", new {
+                       page = Model.Page - 1,
+                       q = Model.SearchText,
+                       categoryId = Model.SelectedCategoryId,
+                       subjectId = Model.SelectedSubjectId
+                   })">
+                    قبلی
+                </a>
+            </li>
+
+            <!-- Page Numbers -->
+            @for (int i = 1; i <= Model.TotalPages; i++)
+            {
+                <li class="page-item @(i == Model.Page ? "active" : "")">
+                    <a class="page-link"
+                       href="@Url.Action("Index", new {
+                           page = i,
+                           q = Model.SearchText,
+                           categoryId = Model.SelectedCategoryId,
+                           subjectId = Model.SelectedSubjectId
+                       })">
+                        @i
+                    </a>
+                </li>
+            }
+
+            <!-- Next -->
+            <li class="page-item @(Model.Page == Model.TotalPages ? "disabled" : "")">
+                <a class="page-link"
+                   href="@Url.Action("Index", new {
+                       page = Model.Page + 1,
+                       q = Model.SearchText,
+                       categoryId = Model.SelectedCategoryId,
+                       subjectId = Model.SelectedSubjectId
+                   })">
+                    بعدی
+                </a>
+            </li>
+        </ul>
+    </nav>
+}
+@if(Model.Courses.Count==0)
+{
                 <div class="col-md-4">
                     <div class="card course-card shadow-sm">
-                        <img src="/images/course1.png" class="card-img-top" alt="">
+                        <img src="/uploads/0c956e1f-0fa6-418b-be83-685e4d341828.png" class="card-img-top" alt="">
                         <div class="card-body">
                             <h5 class="card-title">آموزش برنامه‌نویسی ASP.NET Core</h5>
                             <p class="card-text text-muted">از صفر تا ساخت پروژه واقعی</p>
@@ -46,20 +120,20 @@
                 </div>
                 <div class="col-md-4">
                     <div class="card course-card shadow-sm">
-                        <img src="/images/course2.png" class="card-img-top" alt="">
+                        <img src="/uploads/f53bbf8b-ed1e-4075-a4bc-4b17f5122bf5.png" class="card-img-top" alt="">
                         <div class="card-body">
                             <h5 class="card-title">آموزش طراحی وب با Bootstrap 5</h5>
                             <p class="card-text text-muted">طراحی واکنش‌گرا و مدرن</p>
                             <div class="d-flex justify-content-between align-items-center mt-3">
                                 <span class="fw-bold text-primary">320,000 تومان</span>
-                                <a href="course-details.html" class="btn btn-outline-primary btn-sm">جزئیات</a>
+                                <a href="/courses/details/2003" class="btn btn-outline-primary btn-sm">جزئیات</a>
                             </div>
                         </div>
                     </div>
                 </div>
                 <div class="col-md-4">
                     <div class="card course-card shadow-sm">
-                        <img src="/images/course3.png" class="card-img-top" alt="">
+                        <img src="/uploads/c5a0da57-7071-4944-9669-31bbb2f4f924.png" class="card-img-top" alt="">
                         <div class="card-body">
                             <h5 class="card-title">مهارت‌های تدریس برای مدرسین</h5>
                             <p class="card-text text-muted">چطور تدریس جذاب و مؤثر داشته باشیم</p>
@@ -70,6 +144,7 @@
                         </div>
                     </div>
                 </div>
+                }
             </div>
         </div>
     </section>

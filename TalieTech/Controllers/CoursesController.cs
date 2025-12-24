@@ -21,10 +21,49 @@ namespace TalieTech.Controllers
         }
 
         // GET: Courses
-        public async Task<IActionResult> Index()
+        //public async Task<IActionResult> Index()
+        //{
+        //    var appDbContext = _context.Courses.Include(c => c.Subject);
+        //    return View(await appDbContext.ToListAsync());
+        //}
+
+        public async Task<IActionResult> Index(string? q, int? categoryId, int? subjectId, int page = 1)
         {
-            var appDbContext = _context.Courses.Include(c => c.Subject);
-            return View(await appDbContext.ToListAsync());
+            int pageSize = 1;
+
+            var query = _context.Courses.Include(c => c.Subject).AsQueryable();
+
+            if (!string.IsNullOrWhiteSpace(q))
+                query = query.Where(c =>
+                EF.Functions.Like(c.Title, $"%{q}%") ||
+                EF.Functions.Like(c.Description, $"%{q}%"));
+
+            if (categoryId.HasValue)
+                query = query.Where(c => c.Subject != null && c.Subject.CategoryId == categoryId.Value);
+
+            if (subjectId.HasValue)
+                query = query.Where(c => c.Subject != null && c.Subject.Id == subjectId.Value);
+
+
+            var totalItems = await query.CountAsync();
+            var courses = await query.Skip((page - 1) * pageSize)
+                .Take(pageSize)
+                .ToListAsync();
+
+
+
+            var model = new CourseIndexViewModel
+            {
+                Courses = courses,
+                SelectedCategoryId = categoryId,
+                SelectedSubjectId = subjectId,
+                SearchText = q,
+                Page = page,
+                TotalItems = totalItems,
+                PageSize = pageSize
+            };
+
+            return View("~/Views/Home/Index.cshtml", model);
         }
 
         // GET: Courses/Details/5
@@ -58,4 +97,16 @@ namespace TalieTech.Controllers
 
        
     }
+}
+public class CourseIndexViewModel
+{
+    public List<Course> Courses { get; set; } = new List<Course>();
+    public int? SelectedCategoryId { get; set; }
+    public int? SelectedSubjectId { get; set; }
+    public string? SearchText { get; set; }
+    public int Page { get; set; }
+    public int TotalItems { get; set; }
+    public int PageSize { get; set; }
+    public int TotalPages => (int)Math.Ceiling((double)TotalItems / PageSize);
+
 }

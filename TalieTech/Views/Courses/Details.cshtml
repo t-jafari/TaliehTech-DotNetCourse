@@ -9,7 +9,11 @@
         <!-- تصویر و اطلاعات اصلی -->
         <div class="col-lg-8">
             <div class="card course-hero">
-                <img src="~/images/course1.png" class="card-img-top" alt="دوره نمونه">
+                @if (!string.IsNullOrEmpty(Model.ImagePath))
+                {
+                    <img src="@Model.ImagePath" alt="Course Image" class="card-img-top" />
+                }
+                
                 <div class="card-body">
                     <h2 class="card-title mb-3">
                         @Html.DisplayFor(model => model.Title)
@@ -21,7 +25,7 @@
                     <p>
                         @Html.DisplayFor(model => model.Description)
                     </p>
-                    <h4 class="text-primary mt-4">قیمت: ۳۵۰,۰۰۰ تومان</h4>
+                    <h4 class="text-primary mt-4">قیمت: @Model.Price تومان</h4>
                     <a href="/Checkout" class="btn btn-primary btn-lg mt-3">خرید این دوره</a>
                 </div>
             </div>
@@ -32,16 +36,21 @@
             <div class="card p-3 shadow-sm">
                 <h5 class="mb-3">مشخصات دوره</h5>
                 <ul class="list-unstyled small">
-                    <li><i class="bi bi-clock"></i> مدت: ۲۰ ساعت</li>
-                    <li><i class="bi bi-bar-chart"></i> سطح: متوسط</li>
-                    <li><i class="bi bi-calendar"></i> شروع: آبان ۱۴۰۳</li>
-                    <li><i class="bi bi-translate"></i> زبان: فارسی</li>
+                    <li><i class="bi bi-clock"></i> مدت: @Model.DurationHours ساعت</li>
+                    <li><i class="bi bi-bar-chart"></i> سطح: @Model.Level</li>
+                    <li><i class="bi bi-calendar"></i> شروع: 
+                        @if (Model.StartDate.HasValue)
+                        {
+                            <span>@Model.StartDate.Value.ToPersianMonthYear()</span>
+                        }
+                        </li>
+                    <li><i class="bi bi-translate"></i> زبان: @Model.Language</li>
                 </ul>
             </div>
         </div>
     </div>
     <div>
-        <a asp-action="Edit" asp-route-id="@Model?.Id">Edit</a> |
-        <a asp-action="Index">Back to List</a>
+        <a asp-action="Edit" asp-area="Admin" asp-route-id="@Model?.Id">Edit</a> |
+        <a asp-action="Index" asp-controller="Home">Back to List</a>
     </div>
 </section>

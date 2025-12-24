@@ -11,6 +11,7 @@
     <title>@ViewData["Title"] - بخش ادمین</title>
 
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/lib/persian-datepicker/dist/css/persian-datepicker.min.css" />
     <link rel="stylesheet" href="~/css/admin.css" />
 </head>
 <body>
@@ -50,7 +51,10 @@
     </div>
 
     <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    @* <script src="~/js/jquery.min.js"></script> *@
     <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/lib/persian-datepicker/dist/js/persian-date.min.js"></script>
+    <script src="~/lib/persian-datepicker/dist/js/persian-datepicker.min.js"></script>
 @*     <script src="~/js/site.js" asp-append-version="true"></script>*@ 
  <script>
         const getSubjectsUrl = '@Url.Action("GetSubjectsByCategory", "Courses")';

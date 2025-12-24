@@ -16,7 +16,8 @@ namespace TalieTech.Controllers
         public IActionResult Index()
         {
             string welcomeMsg = "سلام به دنیای برنامه نویسی";
-
+            CourseIndexViewModel model = new CourseIndexViewModel();
+            return View(model);
             return View("Index", welcomeMsg);
         }
 

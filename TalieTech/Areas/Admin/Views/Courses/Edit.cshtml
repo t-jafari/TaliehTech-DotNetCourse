@@ -2,37 +2,152 @@
 
 @{
     ViewData["Title"] = "Edit";
-}
 
+}
+@using System.Globalization;
+
+@{
+    string? persianStartDate = null;
+
+    if (Model.StartDate.HasValue)
+    {
+        var pc = new PersianCalendar();
+        var d = Model.StartDate.Value;
+
+        persianStartDate = $"{pc.GetYear(d)}/{pc.GetMonth(d):00}/{pc.GetDayOfMonth(d):00}";
+    }
+}
 <h1>Edit</h1>
 
 <h4>Course</h4>
 <hr />
-<div class="row">
-    <div class="col-md-4">
-        <form asp-action="Edit">
-            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
-            <input type="hidden" asp-for="Id" />
-            <div class="form-group">
-                <label asp-for="Title" class="control-label"></label>
+<div class="container">
+    <form asp-action="Edit" enctype="multipart/form-data" method="post">
+        <input type="hidden" asp-for="Id" />
+
+        <div class="row g-4">
+
+            <!-- عنوان -->
+            <div class="col-md-6">
+                <label  class="form-label">عنوان</label>
                 <input asp-for="Title" class="form-control" />
                 <span asp-validation-for="Title" class="text-danger"></span>
             </div>
-            <div class="form-group">
-                <label asp-for="Description" class="control-label"></label>
-                <input asp-for="Description" class="form-control" />
+
+            <!-- توضیحات -->
+            <div class="col-md-6">
+                <label  class="form-label">توضیحات</label>
+                <input asp-for="Description" class="form-control" multiple/>
                 <span asp-validation-for="Description" class="text-danger"></span>
             </div>
-            @await Component.InvokeAsync("CategorySubject", new {
-            selectedCategoryId = ViewData["CategoryId"],
-                        selectedSubjectId = ViewData["SubjectId"]})
-            
-            <div class="form-group">
-                <input type="submit" value="Save" class="btn btn-primary" />
-                <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+
+            <!-- دسته بندی و موضوع -->
+            <div class="col-md-6">
+                <label class="form-label">دسته‌بندی و موضوع</label>
+                <div class="border p-2 rounded">
+                    @await Component.InvokeAsync("CategorySubject", new {
+                    selectedCategoryId = ViewData["CategoryId"],
+                                        selectedSubjectId = ViewData["SubjectId"]
+                                        })
+                </div>
             </div>
-          
-        </form>
-    </div>
+
+            <!-- آپلود تصویر -->
+            <div class="col-md-6">
+                <label for="ImageFile" class="form-label">تصویر دوره</label>
+                <input asp-for="ImageFile" type="file" class="form-control" accept="image/*" />
+                @if (!string.IsNullOrEmpty(Model.ImagePath))
+                {
+                    <div class="form-group mt-3">
+                        <label class="d-block mb-2 fw-bold">تصویر فعلی:</label>
+
+                        <div class="thumbnail-box border rounded p-2"
+                             style="width:160px; background:#f8f9fa;">
+                            <img src="@Model.ImagePath"
+                                 alt="Course Thumbnail"
+                                 class="img-fluid rounded"
+                                 style="width:100%; height:auto; object-fit:cover;" />
+                        </div>
+                    </div>
+                }
+            </div>
+
+            <!-- قیمت -->
+            <div class="col-md-6">
+                <label class="form-label">قیمت</label>
+                <input asp-for="Price" class="form-control" />
+                <span asp-validation-for="Price" class="text-danger"></span>
+            </div>
+
+            <!-- مدت -->
+            <div class="col-md-6">
+                <label class="form-label">مدت (ساعت)</label>
+                <input asp-for="DurationHours" class="form-control" />
+                <span asp-validation-for="DurationHours" class="text-danger"></span>
+            </div>
+
+            <!-- سطح -->
+            <div class="col-md-6">
+                <label class="form-label">سطح</label>
+                <select asp-for="Level" class="form-control">
+                    <option value="">انتخاب سطح</option>
+                    <option>مقدماتی</option>
+                    <option>متوسط</option>
+                    <option>پیشرفته</option>
+                </select>
+                <span asp-validation-for="Level" class="text-danger"></span>
+            </div>
+
+            <!-- تاریخ شروع -->
+            <div class="col-md-6">
+                <label class="form-label">تاریخ شروع</label>
+                <div class="input-group">
+                    <input id="StartDatePicker"
+                           value="@persianStartDate"
+                           name="StartDatePersian"
+                           class="form-control"
+                           type="text"
+                           autocomplete="off" />
+
+                    <input type="hidden" asp-for="StartDate" id="StartDateHidden" />
+                </div>
+                <span asp-validation-for="StartDate" class="text-danger"></span>
+            </div>
+
+            <!-- زبان -->
+            <div class="col-md-6">
+                <label class="form-label">زبان دوره</label>
+                <select asp-for="Language" class="form-control">
+                    <option value="">انتخاب زبان</option>
+                    <option value="فارسی">فارسی</option>
+                    <option value="انگلیسی">انگلیسی</option>
+                </select>
+                <span asp-validation-for="Language" class="text-danger"></span>
+            </div>
+
+            <!-- دکمه‌ها -->
+            <div class="col-12 mt-3">
+                <button type="submit" class="btn btn-primary">ذخیره</button>
+                <a asp-action="Index" class="btn btn-secondary">بازگشت</a>
+            </div>
+
+        </div>
+    </form>
 </div>
+
+@section Scripts {
+    <script>
+                   $("#StartDatePicker").persianDatepicker({
+            format: "YYYY/MM/DD",
+            initialValue: true,
+            initialValueType: "persian",
+            calendar: {
+                persian: { locale: 'fa' }
+            }
+        });
+
+        $("#StartDatePicker").val("@persianStartDate");
+
+    </script>
+}
 

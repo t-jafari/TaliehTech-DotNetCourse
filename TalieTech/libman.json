@@ -1,0 +1,25 @@
+{
+  "version": "3.0",
+  "defaultProvider": "cdnjs",
+  "libraries": [
+
+    {
+      "provider": "jsdelivr",
+      "library": "persian-datepicker@1.2.0",
+      "destination": "wwwroot/lib/persian-datepicker/",
+      "files": [
+        "dist/css/persian-datepicker.min.css",
+        "dist/js/persian-datepicker.js",
+        "dist/js/persian-datepicker.min.js"
+      ]
+    },
+    {
+      "provider": "jsdelivr",
+      "library": "persian-date@1.1.0",
+      "destination": "wwwroot/lib/persian-date/",
+      "files": [
+        "dist/persian-date.min.js"
+      ]
+    }
+  ]
+}

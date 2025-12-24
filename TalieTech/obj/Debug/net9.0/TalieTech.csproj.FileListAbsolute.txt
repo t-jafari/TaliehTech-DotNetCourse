@@ -939,3 +939,14 @@ D:\Youtube\TalieTechProject\TaliehTech-DotNetCourse\TalieTech\obj\Debug\net9.0\r
 D:\Youtube\TalieTechProject\TaliehTech-DotNetCourse\TalieTech\obj\Debug\net9.0\TalieTech.pdb
 D:\Youtube\TalieTechProject\TaliehTech-DotNetCourse\TalieTech\obj\Debug\net9.0\TalieTech.genruntimeconfig.cache
 D:\Youtube\TalieTechProject\TaliehTech-DotNetCourse\TalieTech\obj\Debug\net9.0\ref\TalieTech.dll
+D:\Youtube\TalieTechProject\TaliehTech-DotNetCourse\TalieTech\obj\Debug\net9.0\compressed\dbg71e7u0s-wqqoxze1tc.gz
+D:\Youtube\TalieTechProject\TaliehTech-DotNetCourse\TalieTech\obj\Debug\net9.0\compressed\vkl7w83thr-me7rxq26ki.gz
+D:\Youtube\TalieTechProject\TaliehTech-DotNetCourse\TalieTech\obj\Debug\net9.0\compressed\z27uwfv9zu-o1o13a6vjx.gz
+D:\Youtube\TalieTechProject\TaliehTech-DotNetCourse\TalieTech\obj\Debug\net9.0\compressed\jsiv69xz15-7ut2rmch5b.gz
+D:\Youtube\TalieTechProject\TaliehTech-DotNetCourse\TalieTech\obj\Debug\net9.0\compressed\rgmrrqsoz7-9etj3ntt6j.gz
+D:\Youtube\TalieTechProject\TaliehTech-DotNetCourse\TalieTech\obj\Debug\net9.0\compressed\6xadtausca-ni8j9cx0mb.gz
+D:\Youtube\TalieTechProject\TaliehTech-DotNetCourse\TalieTech\bin\Debug\net9.0\libman.json
+D:\Youtube\TalieTechProject\TaliehTech-DotNetCourse\TalieTech\obj\Debug\net9.0\compressed\6a8r21fywd-7ut2rmch5b.gz
+D:\Youtube\TalieTechProject\TaliehTech-DotNetCourse\TalieTech\obj\Debug\net9.0\compressed\e5nlv0dy7i-ni8j9cx0mb.gz
+D:\Youtube\TalieTechProject\TaliehTech-DotNetCourse\TalieTech\obj\Debug\net9.0\compressed\wkbomxrpbz-sw3hcwlqs1.gz
+D:\Youtube\TalieTechProject\TaliehTech-DotNetCourse\TalieTech\obj\Debug\net9.0\compressed\3cyo70yv7k-i09m9lj5iu.gz

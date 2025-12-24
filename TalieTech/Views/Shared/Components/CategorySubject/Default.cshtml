@@ -7,14 +7,14 @@
 {
     <div class="form-group">
 
-        <select id="CategoryId" class="form-control"
+        <select id="CategoryId" name="categoryId" class="form-control"
         asp-items="ViewBag.Categories">
             <option value="">-- دسته بندی --</option>
         </select>
     </div>
 
-    <div class="form-group">      
-        <select id="SubjectId" class="form-control" asp-items="ViewBag.Subjects">
+    <div class="form-group">
+        <select id="SubjectId" name=SubjectId class="form-control" asp-items="ViewBag.Subjects">
             <option value="">-- موضوع --</option>
         </select>
     </div>
@@ -23,14 +23,13 @@
 else
 {
 <div class="form-group">
-    <label>Category</label>
+    
         <select id="CategoryId" name=CategoryId class ="form-control" asp-items="ViewBag.Categories">
         <option value="">-- دسته بندی --</option>
     </select>
 </div>
 
 <div class="form-group">
-    <label class="control-label">Subject</label>
         <select id="SubjectId" name=SubjectId class="form-control" asp-items="ViewBag.Subjects">
         <option value="">-- موضوع --</option>
     </select>

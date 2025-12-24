@@ -23,9 +23,16 @@ namespace TalieTech.ViewComponents
 
             ViewData["Categories"] = new SelectList(categories, "Id", "Name", selectedCategoryId);
             ViewData["Subjects"] = new SelectList(subjects, "Id", "Name", selectedSubjectId);
-
-            return View();
+            var model = new CourseIndexViewModel
+            {
+               
+                SelectedCategoryId = selectedCategoryId,
+                SelectedSubjectId = selectedSubjectId
+            };
+            return View(model);
         }
 
     }
+   
+
 }
