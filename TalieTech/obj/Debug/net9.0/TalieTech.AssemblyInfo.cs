@@ -11,10 +11,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.AspNetCore.Identity.UI.UIFrameworkAttribute("Bootstrap5")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("TalieTech")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f9c3a0f65cd503da42b5917b3c53b2bf85123953")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b9204b9681bcb19ca1883d4cf418bd0db5e34317")]
 [assembly: System.Reflection.AssemblyProductAttribute("TalieTech")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TalieTech")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

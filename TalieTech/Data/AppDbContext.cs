@@ -1,9 +1,11 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore;
 using TalieTech.Models;
+using TalieTech.Models.Identity;
 
 namespace TalieTech.Data
 {
-    public class AppDbContext:DbContext
+    public class AppDbContext: IdentityDbContext<ApplicationUser>
     {
         public AppDbContext(DbContextOptions<AppDbContext> options) : base(options) { }       
         public DbSet<Course> Courses { get; set; }
@@ -14,6 +16,8 @@ namespace TalieTech.Data
         public DbSet<StudentCourse> StudentCourses { get; set; }
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
+            base.OnModelCreating(modelBuilder); // ⭐⭐⭐ حیاتی
+
 
             //Fluent API
             modelBuilder.Entity<Student>()
